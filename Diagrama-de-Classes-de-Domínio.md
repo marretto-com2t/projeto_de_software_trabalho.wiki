@@ -1,4 +1,9 @@
-![image](https://github.com/marretto-com2t/projeto_de_software_trabalho/assets/163445868/5727e34b-2ba4-4380-9149-b2e0432531d2)
+* Ver 1.0 - [ClassesDeDominio1.0.pdf](https://github.com/marretto-com2t/projeto_de_software_trabalho/files/15098219/ClassesDeDominio1.0.pdf)
+
+* Ver 2.0
+
+![image](https://github.com/marretto-com2t/projeto_de_software_trabalho/assets/163445868/9c134bbe-d1f0-4f4d-9d44-bf754e2ab646)
+
 
 Guilherme Costa da Silva Teixeira RA: 10339781
 

@@ -6,6 +6,5 @@ Caso de Uso - [Comprar_Ingresso.pdf](https://github.com/marretto-com2t/projeto_d
 
 ![image](https://github.com/marretto-com2t/projeto_de_software_trabalho/assets/163445868/34bcd563-af81-4ec8-b144-ac4c7a8a65df)
 
-![image](https://github.com/marretto-com2t/projeto_de_software_trabalho/assets/163445868/2fbe5bc8-2b80-41ae-a30c-42d981c0ad45)
-
+![image](https://github.com/marretto-com2t/projeto_de_software_trabalho/assets/163445868/09d9e73e-f01d-4956-bece-fd6e172b9693)
 

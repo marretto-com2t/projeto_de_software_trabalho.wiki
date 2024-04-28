@@ -2,8 +2,7 @@
 
 * Ver 2.0
 
-![image](https://github.com/marretto-com2t/projeto_de_software_trabalho/assets/163445868/9c134bbe-d1f0-4f4d-9d44-bf754e2ab646)
-
+![image](https://github.com/marretto-com2t/projeto_de_software_trabalho/assets/163445868/4ad626f0-b989-46a1-941f-5e66d9a60825)
 
 Guilherme Costa da Silva Teixeira RA: 10339781
 

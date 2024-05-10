@@ -4,7 +4,6 @@
 
 * Ver3.0 -
 
-![image](https://github.com/marretto-com2t/projeto_de_software_trabalho/assets/163445868/2374127b-c425-4045-9a55-b27240dab607)
-
+![image](https://github.com/marretto-com2t/projeto_de_software_trabalho/assets/163445868/49e08ed6-8743-4f47-81d4-6b8f779f2d07)
 
 

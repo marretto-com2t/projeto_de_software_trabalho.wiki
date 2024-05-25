@@ -2,4 +2,5 @@
 
 
 
-[Screenshot_2.pdf](https://github.com/marretto-com2t/projeto_de_software_trabalho/files/15443503/Screenshot_2.pdf)
+[UML1.pdf](https://github.com/marretto-com2t/projeto_de_software_trabalho/files/15443511/UML1.pdf)
+
